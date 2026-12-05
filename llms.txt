@@ -1,0 +1,13 @@
+# Örnek Mühendislik
+
+> Belediyeler ve altyapı kurumları için saha ölçümü, coğrafi veri yönetimi ve proje danışmanlığı. Örnek şablon içeriğidir.
+
+## tr
+
+- [Ankara merkezli altyapı ve harita mühendisliği](https://polar-cbs-engineering.github.io/pilot-preview/tr/): Belediyeler ve altyapı kurumları için saha ölçümü, coğrafi veri yönetimi ve proje danışmanlığı. Örnek şablon içeriğidir.
+- [Altyapı envanteri ve sayısallaştırma](https://polar-cbs-engineering.github.io/pilot-preview/tr/hizmetler/altyapi-envanteri/): Su, kanalizasyon ve yol altyapısının sahada ölçülmesi, sayısallaştırılması ve tek bir coğrafi veri tabanında toplanması.
+
+## en
+
+- [Infrastructure and mapping engineering from Ankara](https://polar-cbs-engineering.github.io/pilot-preview/en/): Field surveying, geospatial data management and project consultancy for municipalities and utilities. Sample template content.
+- [Infrastructure inventory and digitisation](https://polar-cbs-engineering.github.io/pilot-preview/en/services/infrastructure-inventory/): Surveying, digitising and consolidating water, sewer and road infrastructure into a single geospatial database for public agencies.
